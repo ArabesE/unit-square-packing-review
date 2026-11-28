@@ -1,0 +1,8 @@
+Fetching ProofWidgets cloud release... done!
+Current branch: HEAD
+Using cache (Cloudflare) from origin: leanprover-community/mathlib4
+Attempting to download 2552 file(s) from leanprover-community/mathlib4 cache
+Decompressing 2552 file(s)
+Unpacked in 4453 ms
+Completed successfully!
+Downloaded: 2552 file(s) [attempted 2552/2552 = 100%, 21 KB/s]

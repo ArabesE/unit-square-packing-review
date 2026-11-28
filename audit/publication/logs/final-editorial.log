@@ -1,0 +1,22 @@
+Candidate 0f10ab0555230e3ef80d3606e46d9510640a5712
+Sole parent 046ad4a85ecf6bdb35f83d7afdbf02e3f20dc878
+M	publication/AI-DISCLOSURE.md
+M	publication/PROVENANCE.md
+M	publication/README.md
+M	publication/manuscript.pdf
+M	publication/manuscript.tex
+All 128 verified research paths and 29 additional Phase III audit paths match, including modes.
+formalization subtree 9cfdc7fbe04e2bee02c5f6584953eccf6cf8db32
+audit/phase-ii subtree bb6874950625780af2bfabb1a1ee955dcd6ec3ad
+audit/phase-iii-independent subtree 656858b466f5bbe0222cc75bdb0e4cc044923571
+Resolved local guide links (including directory and heading targets): 93
+Distinct proof-map declarations found in their linked source rows: 40
+pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)
+BibTeX 0.99d (TeX Live 2025/dev/Debian)
+GNU Make 4.4.1
+Bibliography entries resolved: 10
+Final TeX warnings, overfull boxes, BibTeX warnings: none
+Submitted PDF SHA-256: 9e31bbd40b1f88265d1896c3824792f9c88cb7bf266f67ff401da4fd2e674cc4
+Rebuilt PDF SHA-256: 9e31bbd40b1f88265d1896c3824792f9c88cb7bf266f67ff401da4fd2e674cc4
+Pages:           11
+PDF comparison: byte-identical

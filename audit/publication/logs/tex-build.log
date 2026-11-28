@@ -1,0 +1,68 @@
+Selected compiler invocations, warnings and PDF results from the earlier publication audit. Standard installation paths and package loading output omitted.
+
+pdflatex -halt-on-error -file-line-error -interaction=nonstopmode manuscript.tex
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian) (preloaded format=pdflatex)
+LaTeX Warning: Reference `thm:main' on page 1 undefined on input line 45.
+LaTeX Warning: Citation `eg' on page 1 undefined on input line 48.
+LaTeX Warning: Citation `rv' on page 1 undefined on input line 48.
+LaTeX Warning: Reference `cor:half' on page 1 undefined on input line 48.
+LaTeX Warning: Citation `buiupper' on page 1 undefined on input line 48.
+LaTeX Warning: Citation `mcclenagan' on page 1 undefined on input line 48.
+LaTeX Warning: Citation `chunggraham' on page 1 undefined on input line 48.
+LaTeX Warning: Citation `correction' on page 1 undefined on input line 48.
+LaTeX Warning: Citation `robins' on page 2 undefined on input line 52.
+LaTeX Warning: Citation `rv' on page 2 undefined on input line 70.
+LaTeX Warning: Reference `lem:corridor' on page 3 undefined on input line 92.
+LaTeX Warning: Reference `eq:mesh' on page 4 undefined on input line 94.
+LaTeX Warning: Reference `lem:mesh' on page 4 undefined on input line 111.
+LaTeX Warning: Reference `eq:edited' on page 4 undefined on input line 119.
+LaTeX Warning: Reference `eq:density' on page 5 undefined on input line 123.
+LaTeX Warning: Reference `eq:mesh' on page 5 undefined on input line 123.
+LaTeX Warning: Reference `eq:density' on page 5 undefined on input line 123.
+LaTeX Warning: Citation `buigood' on page 5 undefined on input line 126.
+LaTeX Warning: Reference `eq:beta' on page 5 undefined on input line 126.
+LaTeX Warning: Reference `lem:symbol' on page 7 undefined on input line 199.
+LaTeX Warning: Reference `eq:density' on page 7 undefined on input line 199.
+LaTeX Warning: Reference `eq:density' on page 7 undefined on input line 218.
+LaTeX Warning: Reference `eq:weak' on page 7 undefined on input line 225.
+LaTeX Warning: Reference `eq:weak' on page 8 undefined on input line 238.
+LaTeX Warning: Reference `eq:res' on page 8 undefined on input line 238.
+LaTeX Warning: Reference `eq:exterior' on page 8 undefined on input line 249.
+LaTeX Warning: Reference `eq:joint' on page 9 undefined on input line 269.
+LaTeX Warning: Reference `prop:cut' on page 9 undefined on input line 273.
+LaTeX Warning: Reference `eq:row' on page 9 undefined on input line 279.
+LaTeX Warning: Reference `lem:cohere' on page 9 undefined on input line 284.
+LaTeX Warning: Reference `eq:res' on page 9 undefined on input line 284.
+LaTeX Warning: Reference `thm:main' on page 9 undefined on input line 288.
+LaTeX Warning: Reference `eq:obstruction' on page 9 undefined on input line 289
+LaTeX Warning: Reference `eq:obstruction' on page 9 undefined on input line 293
+LaTeX Warning: Reference `eq:obstruction' on page 9 undefined on input line 293
+LaTeX Warning: Reference `eq:error' on page 9 undefined on input line 301.
+LaTeX Warning: Citation `lean' on page 10 undefined on input line 304.
+LaTeX Warning: Citation `mathlib' on page 10 undefined on input line 304.
+LaTeX Warning: There were undefined references.
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+Package rerunfilecheck Warning: File `manuscript.out' has changed.
+Output written on manuscript.pdf (10 pages, 395179 bytes).
+bibtex manuscript
+This is BibTeX, Version 0.99d (TeX Live 2025/dev/Debian)
+pdflatex -halt-on-error -file-line-error -interaction=nonstopmode manuscript.tex
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian) (preloaded format=pdflatex)
+LaTeX Warning: Citation `eg' on page 1 undefined on input line 48.
+LaTeX Warning: Citation `rv' on page 1 undefined on input line 48.
+LaTeX Warning: Citation `buiupper' on page 1 undefined on input line 48.
+LaTeX Warning: Citation `mcclenagan' on page 1 undefined on input line 48.
+LaTeX Warning: Citation `chunggraham' on page 1 undefined on input line 48.
+LaTeX Warning: Citation `correction' on page 1 undefined on input line 48.
+LaTeX Warning: Citation `robins' on page 2 undefined on input line 52.
+LaTeX Warning: Citation `rv' on page 2 undefined on input line 70.
+LaTeX Warning: Citation `buigood' on page 5 undefined on input line 126.
+LaTeX Warning: Citation `lean' on page 10 undefined on input line 304.
+LaTeX Warning: Citation `mathlib' on page 10 undefined on input line 304.
+LaTeX Warning: There were undefined references.
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+Package rerunfilecheck Warning: File `manuscript.out' has changed.
+Output written on manuscript.pdf (10 pages, 452329 bytes).
+pdflatex -halt-on-error -file-line-error -interaction=nonstopmode manuscript.tex
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian) (preloaded format=pdflatex)
+Output written on manuscript.pdf (10 pages, 452731 bytes).

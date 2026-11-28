@@ -1,0 +1,19 @@
+Candidate 046ad4a85ecf6bdb35f83d7afdbf02e3f20dc878 sole parent 63d96d7ece0390ef5e80917611ff2e12a8e5c0d6
+Identical research paths, object IDs and modes: 128
+Identical prior audit paths, object IDs and modes: 157
+Added publication files: 9
+formalization 9cfdc7fbe04e2bee02c5f6584953eccf6cf8db32
+audit/phase-ii bb6874950625780af2bfabb1a1ee955dcd6ec3ad
+audit/phase-iii-independent 656858b466f5bbe0222cc75bdb0e4cc044923571
+publication 712cb0871cd58f2c0ae2c217f2335871a66a251f
+Resolved local guide links (including directory and heading targets): 91
+Distinct proof-map declarations found in their linked source rows: 40
+pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)
+BibTeX 0.99d (TeX Live 2025/dev/Debian)
+GNU Make 4.4.1
+Bibliography entries resolved: 10
+Final TeX warnings, overfull boxes, BibTeX warnings: none
+Submitted PDF SHA-256: dce34d171dd5587b872421887e6704048aa48e64e31646ae6335a5ede15a667b
+Rebuilt PDF SHA-256: dce34d171dd5587b872421887e6704048aa48e64e31646ae6335a5ede15a667b
+Pages:           10
+PDF comparison: byte-identical

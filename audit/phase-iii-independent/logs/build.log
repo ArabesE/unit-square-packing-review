@@ -1,0 +1,297 @@
+ℹ [2568/2636] Built Audit (29s)
+info: ../audit/phase-ii/lean/Audit.lean:116:0: 'PackingAudit.unitSymbol' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../audit/phase-ii/lean/Audit.lean:117:0: 'PackingAudit.tileSymbol' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../audit/phase-ii/lean/Audit.lean:118:0: 'PackingAudit.common_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../audit/phase-ii/lean/Audit.lean:119:0: 'PackingAudit.resolution_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../audit/phase-ii/lean/Audit.lean:176:0: 'PackingAudit.transport_piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../audit/phase-ii/lean/Audit.lean:177:0: 'PackingAudit.selected_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../audit/phase-ii/lean/Audit.lean:178:0: 'PackingAudit.error_substitution' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../audit/phase-ii/lean/Audit.lean:204:0: 'PackingAudit.commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../audit/phase-ii/lean/Audit.lean:245:0: 'PackingAudit.physical_tile_symbol' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../audit/phase-ii/lean/Audit.lean:246:0: 'PackingAudit.exponent_conversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../audit/phase-ii/lean/Audit.lean:247:0: 'PackingAudit.power_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../audit/phase-ii/lean/Audit.lean:271:0: 'PackingAudit.superposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../audit/phase-ii/lean/Audit.lean:303:0: 'PackingAudit.full_wall_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../audit/phase-ii/lean/Audit.lean:335:0: 'PackingAudit.cell_coherence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../audit/phase-ii/lean/Audit.lean:336:0: 'PackingAudit.transport_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../audit/phase-ii/lean/Audit.lean:394:0: 'PackingAudit.actual_tile_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../audit/phase-ii/lean/Audit.lean:395:0: 'PackingAudit.planar_symbol' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../audit/phase-ii/lean/Audit.lean:461:0: 'PackingAudit.interior_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../audit/phase-ii/lean/Audit.lean:462:0: 'PackingAudit.packing_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../audit/phase-ii/lean/Audit.lean:463:0: 'PackingAudit.minimum_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../audit/phase-ii/lean/Audit.lean:507:0: 'PackingAudit.global_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../audit/phase-ii/lean/Audit.lean:550:0: 'PackingAudit.smoothed_void' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../audit/phase-ii/lean/Audit.lean:607:0: 'PackingAudit.small_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2569/2636] Built PhaseIII.Statement (2.7s)
+✔ [2570/2636] Built PhaseIII.Rows (4.3s)
+✔ [2571/2636] Built PhaseIII.Strip (4.9s)
+✔ [2572/2636] Built PhaseIII.Mesh (5.0s)
+✔ [2573/2636] Built PhaseIII.LocalGeometry (2.6s)
+✔ [2574/2636] Built PhaseIII.Smoothing (6.1s)
+✔ [2575/2636] Built PhaseIII.Dilation (3.3s)
+✔ [2576/2636] Built PhaseIII.Sections (4.9s)
+✔ [2577/2636] Built PhaseIII.Symbols (18s)
+✔ [2578/2636] Built PhaseIII.TileRemainder (6.1s)
+✔ [2579/2636] Built PhaseIII.Profiles (7.6s)
+✔ [2580/2636] Built PhaseIII.Moments (3.0s)
+✔ [2581/2636] Built PhaseIII.EdgeGraphs (2.5s)
+✔ [2582/2636] Built PhaseIII.Order (2.3s)
+✔ [2583/2636] Built PhaseIII.Active (5.8s)
+✔ [2584/2636] Built PhaseIII.Corridor (2.0s)
+✔ [2585/2636] Built PhaseIII.TileCorridor (4.1s)
+✔ [2586/2636] Built PhaseIII.Frames (2.2s)
+✔ [2587/2636] Built PhaseIII.LocalRigidity (2.4s)
+✔ [2588/2636] Built PhaseIII.Wall (3.3s)
+✔ [2589/2636] Built PhaseIII.Tilt (8.9s)
+✔ [2590/2636] Built PhaseIII.Overlap (2.7s)
+✔ [2591/2636] Built PhaseIII.CellBudget (7.4s)
+✔ [2592/2636] Built PhaseIII.CellTilt (3.0s)
+⚠ [2593/2636] Built PhaseIII.GridLines (4.0s)
+warning: PhaseIII/GridLines.lean:50:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: PhaseIII/GridLines.lean:54:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [2594/2636] Built PhaseIII.Energy (2.8s)
+✔ [2595/2636] Built PhaseIII.Faces (3.6s)
+✔ [2596/2636] Built PhaseIII.Raster (2.4s)
+⚠ [2597/2636] Built PhaseIII.Collar (3.2s)
+warning: PhaseIII/Collar.lean:83:96: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [2598/2636] Built PhaseIII.EditPacking (3.3s)
+✔ [2599/2636] Built PhaseIII.Cutoff (3.0s)
+✔ [2600/2636] Built PhaseIII.ControlledField (5.5s)
+⚠ [2601/2636] Built PhaseIII.FieldCells (2.5s)
+warning: PhaseIII/FieldCells.lean:72:38: unused variable `hs`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [2602/2636] Built PhaseIII.Density (3.7s)
+⚠ [2603/2636] Built PhaseIII.StepVariation (4.5s)
+warning: PhaseIII/StepVariation.lean:88:87: This simp argument is unused:
+  sub_zero
+
+Hint: Omit it from the simp argument list.
+  simp only [Fin.cases_succ, ̲Fin.lastCases_last, ̲zero_sub, ̲abs_neg,̵s̵u̵b̵_̵z̵e̵r̵o̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [2604/2636] Built PhaseIII.GoodRows (5.3s)
+⚠ [2605/2636] Built PhaseIII.PhysicalMoments (2.3s)
+warning: PhaseIII/PhysicalMoments.lean:15:93: unused variable `x`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: PhaseIII/PhysicalMoments.lean:47:9: unused variable `i`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: PhaseIII/PhysicalMoments.lean:47:32: unused variable `i`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [2606/2636] Built PhaseIII.Oscillation (3.4s)
+⚠ [2607/2636] Built PhaseIII.TileModes (4.7s)
+warning: PhaseIII/TileModes.lean:96:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: PhaseIII/TileModes.lean:98:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2608/2636] Built PhaseIII.Translation (6.3s)
+warning: PhaseIII/Translation.lean:84:24: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+✔ [2609/2636] Built PhaseIII.Container (2.9s)
+⚠ [2610/2636] Built PhaseIII.TileFirst (3.1s)
+warning: PhaseIII/TileFirst.lean:68:33: This simp argument is unused:
+  D
+
+Hint: Omit it from the simp argument list.
+  simp [axisVector,D̵,̵ ̲centerTile, ̲Tile.point, ̲momentIntegrand, ̲frequency, ̲a, ̲d,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲character_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [2611/2636] Built PhaseIII.Spread (3.8s)
+⚠ [2612/2636] Built PhaseIII.Errors (2.2s)
+warning: PhaseIII/Errors.lean:55:20: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: PhaseIII/Errors.lean:55:34: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [2613/2636] Built PhaseIII.WeakTile (2.6s)
+✔ [2614/2636] Built PhaseIII.Balance (5.5s)
+✔ [2615/2636] Built PhaseIII.Commutator (3.1s)
+⚠ [2616/2636] Built PhaseIII.Signals (2.4s)
+warning: PhaseIII/Signals.lean:18:48: This simp argument is unused:
+  smul_smul
+
+Hint: Omit it from the simp argument list.
+  simp [̵g̵,̵s̵m̵u̵l̵_̵s̵m̵u̵l̵,̵h̵L̵.̵n̵e̵'̵]̵[̲g̲,̲ ̲h̲L̲.̲n̲e̲'̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PhaseIII/Signals.lean:23:10: This simp argument is unused:
+  smul_smul
+
+Hint: Omit it from the simp argument list.
+  simp [s̵m̵u̵l̵_̵s̵m̵u̵l̵,̵hL.ne']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PhaseIII/Signals.lean:40:31: unused variable `i`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [2617/2636] Built PhaseIII.DensitySignal (2.8s)
+✔ [2618/2636] Built PhaseIII.MacroBalance (2.1s)
+✔ [2619/2636] Built PhaseIII.AxialDerivative (2.8s)
+✔ [2620/2636] Built PhaseIII.Kernel (3.2s)
+✔ [2621/2636] Built PhaseIII.RowPower (3.1s)
+⚠ [2622/2636] Built PhaseIII.KernelScale (4.3s)
+warning: PhaseIII/KernelScale.lean:15:27: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp [̵p̵o̵w̵_̵s̵u̵c̵c̵,̵s̵m̵u̵l̵_̵s̵m̵u̵l̵,̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵]̵[̲p̲o̲w̲_̲s̲u̲c̲c̲,̲ ̲s̲m̲u̲l̲_̲s̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PhaseIII/KernelScale.lean:17:38: unused variable `h`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: PhaseIII/KernelScale.lean:19:25: This simp argument is unused:
+  Complex.smul_re
+
+Hint: Omit it from the simp argument list.
+  simp [̵p̵r̵o̵d̵u̵c̵t̵K̵,̵k̵e̵r̵n̵e̵l̵1̵,̵C̵o̵m̵p̵l̵e̵x̵.̵s̵m̵u̵l̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵s̵m̵u̵l̵_̵i̵m̵,̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵,̵C̵o̵m̵p̵l̵e̵x̵.̵r̵e̵a̵l̵_̵s̵m̵u̵l̵]̵[̲p̲r̲o̲d̲u̲c̲t̲K̲,̲ ̲k̲e̲r̲n̲e̲l̲1̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲s̲m̲u̲l̲_̲i̲m̲,̲ ̲s̲m̲u̲l̲_̲e̲q̲_̲m̲u̲l̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲r̲e̲a̲l̲_̲s̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PhaseIII/KernelScale.lean:19:41: This simp argument is unused:
+  Complex.smul_im
+
+Hint: Omit it from the simp argument list.
+  simp [̵p̵r̵o̵d̵u̵c̵t̵K̵,̵k̵e̵r̵n̵e̵l̵1̵,̵C̵o̵m̵p̵l̵e̵x̵.̵s̵m̵u̵l̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵s̵m̵u̵l̵_̵i̵m̵,̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵,̵C̵o̵m̵p̵l̵e̵x̵.̵r̵e̵a̵l̵_̵s̵m̵u̵l̵]̵[̲p̲r̲o̲d̲u̲c̲t̲K̲,̲ ̲k̲e̲r̲n̲e̲l̲1̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲s̲m̲u̲l̲_̲r̲e̲,̲ ̲s̲m̲u̲l̲_̲e̲q̲_̲m̲u̲l̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲r̲e̲a̲l̲_̲s̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PhaseIII/KernelScale.lean:19:57: This simp argument is unused:
+  smul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  simp [̵p̵r̵o̵d̵u̵c̵t̵K̵,̵k̵e̵r̵n̵e̵l̵1̵,̵C̵o̵m̵p̵l̵e̵x̵.̵s̵m̵u̵l̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵s̵m̵u̵l̵_̵i̵m̵,̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵,̵C̵o̵m̵p̵l̵e̵x̵.̵r̵e̵a̵l̵_̵s̵m̵u̵l̵]̵[̲p̲r̲o̲d̲u̲c̲t̲K̲,̲ ̲k̲e̲r̲n̲e̲l̲1̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲s̲m̲u̲l̲_̲r̲e̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲s̲m̲u̲l̲_̲i̲m̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲r̲e̲a̲l̲_̲s̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PhaseIII/KernelScale.lean:68:31: unused variable `h`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: PhaseIII/KernelScale.lean:73:27: This simp argument is unused:
+  smul_smul
+
+Hint: Omit it from the simp argument list.
+  simp [̵k̵e̵r̵n̵e̵l̵D̵,̵p̵r̵o̵f̵i̵l̵e̵D̵,̵s̵m̵u̵l̵_̵s̵m̵u̵l̵,̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵,̵p̵o̵w̵_̵t̵w̵o̵,̵m̵u̵l̵_̵a̵s̵s̵o̵c̵]̵[̲k̲e̲r̲n̲e̲l̲D̲,̲ ̲p̲r̲o̲f̲i̲l̲e̲D̲,̲ ̲F̲u̲n̲c̲t̲i̲o̲n̲.̲c̲o̲m̲p̲_̲d̲e̲f̲,̲ ̲p̲o̲w̲_̲t̲w̲o̲,̲ ̲m̲u̲l̲_̲a̲s̲s̲o̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PhaseIII/KernelScale.lean:73:37: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp [̵k̵e̵r̵n̵e̵l̵D̵,̵p̵r̵o̵f̵i̵l̵e̵D̵,̵s̵m̵u̵l̵_̵s̵m̵u̵l̵,̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵,̵p̵o̵w̵_̵t̵w̵o̵,̵m̵u̵l̵_̵a̵s̵s̵o̵c̵]̵[̲k̲e̲r̲n̲e̲l̲D̲,̲ ̲p̲r̲o̲f̲i̲l̲e̲D̲,̲ ̲s̲m̲u̲l̲_̲s̲m̲u̲l̲,̲ ̲p̲o̲w̲_̲t̲w̲o̲,̲ ̲m̲u̲l̲_̲a̲s̲s̲o̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PhaseIII/KernelScale.lean:79:27: This simp argument is unused:
+  smul_smul
+
+Hint: Omit it from the simp argument list.
+  simp [̵k̵e̵r̵n̵e̵l̵D̵D̵,̵p̵r̵o̵f̵i̵l̵e̵D̵D̵,̵s̵m̵u̵l̵_̵s̵m̵u̵l̵,̵p̵o̵w̵_̵s̵u̵c̵c̵,̵m̵u̵l̵_̵a̵s̵s̵o̵c̵]̵[̲k̲e̲r̲n̲e̲l̲D̲D̲,̲ ̲p̲r̲o̲f̲i̲l̲e̲D̲D̲,̲ ̲p̲o̲w̲_̲s̲u̲c̲c̲,̲ ̲m̲u̲l̲_̲a̲s̲s̲o̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PhaseIII/KernelScale.lean:91:42: This simp argument is unused:
+  abs_of_nonneg (pow_nonneg (inv_nonneg.mpr h.le) _)
+
+Hint: Omit it from the simp argument list.
+  simp only [̵n̵o̵r̵m̵_̵s̵m̵u̵l̵,̵R̵e̵a̵l̵.̵n̵o̵r̵m̵_̵e̵q̵_̵a̵b̵s̵,̵a̵b̵s̵_̵o̵f̵_̵n̵o̵n̵n̵e̵g̵ ̵(̵p̵o̵w̵_̵n̵o̵n̵n̵e̵g̵ ̵(̵i̵n̵v̵_̵n̵o̵n̵n̵e̵g̵.̵m̵p̵r̵ ̵h̵.̵l̵e̵)̵ ̵_̵)̵,̵i̵n̵t̵e̵g̵r̵a̵l̵_̵c̵o̵n̵s̵t̵_̵m̵u̵l̵,̵[̲n̲o̲r̲m̲_̲s̲m̲u̲l̲,̲ ̲R̲e̲a̲l̲.̲n̲o̲r̲m̲_̲e̲q̲_̲a̲b̲s̲,̲ ̲i̲n̲t̲e̲g̲r̲a̲l̲_̲c̲o̲n̲s̲t̲_̲m̲u̲l̲,̲
+        Measure.integral_comp_inv_mul_left (fun x => ‖f x‖) η̵,̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵,̵a̵b̵s̵_̵o̵f̵_̵p̵o̵s̵ ̵h̵,̵p̵o̵w̵_̵s̵u̵c̵c̵]̵η̲,̲ ̲s̲m̲u̲l̲_̲e̲q̲_̲m̲u̲l̲,̲ ̲a̲b̲s̲_̲o̲f̲_̲p̲o̲s̲ ̲h̲,̲ ̲p̲o̲w̲_̲s̲u̲c̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [2623/2636] Built PhaseIII.Traces (2.0s)
+⚠ [2624/2636] Built PhaseIII.Forcing (2.2s)
+warning: PhaseIII/Forcing.lean:15:22: This simp argument is unused:
+  norm_mul
+
+Hint: Omit it from the simp argument list.
+  simp [̵f̵r̵e̵q̵u̵e̵n̵c̵y̵L̵,̵i̵w̵,̵n̵o̵r̵m̵_̵m̵u̵l̵,̵a̵b̵s̵_̵o̵f̵_̵p̵o̵s̵ ̵h̵,̵a̵b̵s̵_̵o̵f̵_̵n̵o̵n̵n̵e̵g̵[̲f̲r̲e̲q̲u̲e̲n̲c̲y̲L̲,̲ ̲i̲w̲,̲ ̲a̲b̲s̲_̲o̲f̲_̲p̲o̲s̲ ̲h̲,̲ ̲a̲b̲s̲_̲o̲f̲_̲n̲o̲n̲n̲e̲g̲ fpos]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PhaseIII/Forcing.lean:20:4: This simp argument is unused:
+  Complex.smul_re
+
+Hint: Omit it from the simp argument list.
+  simp [̵M̵o̵d̵e̵.̵c̵a̵r̵r̵i̵e̵r̵,̵f̵r̵e̵q̵u̵e̵n̵c̵y̵,̵M̵o̵d̵e̵.̵v̵e̵c̵t̵o̵r̵,̵c̵h̵a̵r̵a̵c̵t̵e̵r̵,̵m̵o̵d̵e̵F̵r̵e̵q̵u̵e̵n̵c̵y̵,̵a̵x̵i̵s̵M̵o̵d̵e̵,̵f̵r̵e̵q̵u̵e̵n̵c̵y̵L̵,̵i̵w̵,̵c̵a̵r̵r̵i̵e̵r̵,̵←̵C̵o̵m̵p̵l̵e̵x̵.̵e̵x̵p̵_̵a̵d̵d̵,̵
+  ̵ ̵ ̵ ̵ ̵C̵o̵m̵p̵l̵e̵x̵.̵s̵m̵u̵l̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵s̵m̵u̵l̵_̵i̵m̵]̵[̲M̲o̲d̲e̲.̲c̲a̲r̲r̲i̲e̲r̲,̲ ̲f̲r̲e̲q̲u̲e̲n̲c̲y̲,̲ ̲M̲o̲d̲e̲.̲v̲e̲c̲t̲o̲r̲,̲ ̲c̲h̲a̲r̲a̲c̲t̲e̲r̲,̲ ̲m̲o̲d̲e̲F̲r̲e̲q̲u̲e̲n̲c̲y̲,̲ ̲a̲x̲i̲s̲M̲o̲d̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲f̲r̲e̲q̲u̲e̲n̲c̲y̲L̲,̲ ̲i̲w̲,̲ ̲c̲a̲r̲r̲i̲e̲r̲,̲ ̲←̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲e̲x̲p̲_̲a̲d̲d̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲s̲m̲u̲l̲_̲i̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PhaseIII/Forcing.lean:20:20: This simp argument is unused:
+  Complex.smul_im
+
+Hint: Omit it from the simp argument list.
+  simp [̵M̵o̵d̵e̵.̵c̵a̵r̵r̵i̵e̵r̵,̵f̵r̵e̵q̵u̵e̵n̵c̵y̵,̵M̵o̵d̵e̵.̵v̵e̵c̵t̵o̵r̵,̵c̵h̵a̵r̵a̵c̵t̵e̵r̵,̵m̵o̵d̵e̵F̵r̵e̵q̵u̵e̵n̵c̵y̵,̵a̵x̵i̵s̵M̵o̵d̵e̵,̵f̵r̵e̵q̵u̵e̵n̵c̵y̵L̵,̵i̵w̵,̵c̵a̵r̵r̵i̵e̵r̵,̵←̵C̵o̵m̵p̵l̵e̵x̵.̵e̵x̵p̵_̵a̵d̵d̵,̵
+  ̵ ̵ ̵ ̵ ̵C̵o̵m̵p̵l̵e̵x̵.̵s̵m̵u̵l̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵s̵m̵u̵l̵_̵i̵m̵]̵[̲M̲o̲d̲e̲.̲c̲a̲r̲r̲i̲e̲r̲,̲ ̲f̲r̲e̲q̲u̲e̲n̲c̲y̲,̲ ̲M̲o̲d̲e̲.̲v̲e̲c̲t̲o̲r̲,̲ ̲c̲h̲a̲r̲a̲c̲t̲e̲r̲,̲ ̲m̲o̲d̲e̲F̲r̲e̲q̲u̲e̲n̲c̲y̲,̲ ̲a̲x̲i̲s̲M̲o̲d̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲f̲r̲e̲q̲u̲e̲n̲c̲y̲L̲,̲ ̲i̲w̲,̲ ̲c̲a̲r̲r̲i̲e̲r̲,̲ ̲←̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲e̲x̲p̲_̲a̲d̲d̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲s̲m̲u̲l̲_̲r̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PhaseIII/Forcing.lean:26:10: This simp argument is unused:
+  h.le
+
+Hint: Omit it from the simp argument list.
+  simp [̵e̵,̵h̵.̵l̵e̵,̵h̵]̵[̲e̲,̲ ̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [2625/2636] Built PhaseIII.Fraction (2.2s)
+⚠ [2626/2636] Built PhaseIII.WallField (2.8s)
+warning: PhaseIII/WallField.lean:48:58: This simp argument is unused:
+  norm_smul
+
+Hint: Omit it from the simp argument list.
+  simp [̵d̵,̵a̵x̵i̵s̵V̵e̵c̵t̵o̵r̵,̵n̵o̵r̵m̵_̵s̵m̵u̵l̵,̵a̵b̵s̵_̵o̵f̵_̵p̵o̵s̵[̲d̲,̲ ̲a̲x̲i̲s̲V̲e̲c̲t̲o̲r̲,̲ ̲a̲b̲s̲_̲o̲f̲_̲p̲o̲s̲ hη]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2627/2636] Built PhaseIII.Residuals (2.8s)
+warning: PhaseIII/Residuals.lean:30:74: This simp argument is unused:
+  abs_of_nonneg (nn _)
+
+Hint: Omit it from the simp argument list.
+  simp only [̵p̵r̵o̵d̵u̵c̵t̵K̵,̵n̵o̵r̵m̵_̵m̵u̵l̵,̵k̵e̵r̵n̵e̵l̵1̵,̵C̵o̵m̵p̵l̵e̵x̵.̵n̵o̵r̵m̵_̵r̵e̵a̵l̵,̵R̵e̵a̵l̵.̵n̵o̵r̵m̵_̵e̵q̵_̵a̵b̵s̵,̵a̵b̵s̵_̵o̵f̵_̵n̵o̵n̵n̵e̵g̵ ̵(̵n̵n̵ ̵_̵)̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵m̵u̵l̵]̵[̲p̲r̲o̲d̲u̲c̲t̲K̲,̲ ̲n̲o̲r̲m̲_̲m̲u̲l̲,̲ ̲k̲e̲r̲n̲e̲l̲1̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲n̲o̲r̲m̲_̲r̲e̲a̲l̲,̲ ̲R̲e̲a̲l̲.̲n̲o̲r̲m̲_̲e̲q̲_̲a̲b̲s̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲o̲f̲R̲e̲a̲l̲_̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PhaseIII/Residuals.lean:54:60: unused variable `hs`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2628/2636] Built PhaseIII.LineMass (2.9s)
+warning: PhaseIII/LineMass.lean:10:96: unused variable `x`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: PhaseIII/LineMass.lean:118:48: This simp argument is unused:
+  intervalIntegral.integral_const_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [̵κ̵,̵a̵b̵s̵_̵m̵u̵l̵,̵a̵b̵s̵_̵o̵f̵_̵p̵o̵s̵ ̵R̵e̵a̵l̵.̵p̵i̵_̵p̵o̵s̵,̵i̵n̵t̵e̵r̵v̵a̵l̵I̵n̵t̵e̵g̵r̵a̵l̵.̵i̵n̵t̵e̵g̵r̵a̵l̵_̵c̵o̵n̵s̵t̵_̵m̵u̵l̵,̵i̵n̵t̵e̵r̵v̵a̵l̵I̵n̵t̵e̵g̵r̵a̵l̵.̵i̵n̵t̵e̵g̵r̵a̵l̵_̵o̵f̵_̵l̵e̵ ̵a̵b̵,̵r̵e̵s̵t̵r̵i̵c̵t̵_̵I̵o̵c̵_̵e̵q̵_̵r̵e̵s̵t̵r̵i̵c̵t̵_̵I̵c̵c̵]̵[̲κ̲,̲ ̲a̲b̲s̲_̲m̲u̲l̲,̲ ̲a̲b̲s̲_̲o̲f̲_̲p̲o̲s̲ ̲R̲e̲a̲l̲.̲p̲i̲_̲p̲o̲s̲,̲ ̲i̲n̲t̲e̲r̲v̲a̲l̲I̲n̲t̲e̲g̲r̲a̲l̲.̲i̲n̲t̲e̲g̲r̲a̲l̲_̲o̲f̲_̲l̲e̲ ̲a̲b̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲r̲e̲s̲t̲r̲i̲c̲t̲_̲I̲o̲c̲_̲e̲q̲_̲r̲e̲s̲t̲r̲i̲c̲t̲_̲I̲c̲c̲]̲ at H
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2629/2636] Built PhaseIII.Selected (4.6s)
+warning: PhaseIII/Selected.lean:19:42: This simp argument is unused:
+  show 0 ≤ 1 - (1 - η) by linarith
+
+Hint: Omit it from the simp argument list.
+  simp [̵m̵e̵a̵s̵u̵r̵e̵R̵e̵a̵l̵_̵d̵e̵f̵,̵R̵e̵a̵l̵.̵v̵o̵l̵u̵m̵e̵_̵I̵c̵c̵,̵h̵,̵s̵h̵o̵w̵ ̵0̵≤̵1̵-̵(̵1̵-̵η̵)̵ ̵b̵y̵ ̵l̵i̵n̵a̵r̵i̵t̵h̵]̵[̲m̲e̲a̲s̲u̲r̲e̲R̲e̲a̲l̲_̲d̲e̲f̲,̲ ̲R̲e̲a̲l̲.̲v̲o̲l̲u̲m̲e̲_̲I̲c̲c̲,̲ ̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PhaseIII/Selected.lean:65:32: This simp argument is unused:
+  norm_mul
+
+Hint: Omit it from the simp argument list.
+  simp [̵M̵,̵m̵i̵x̵e̵d̵R̵e̵s̵i̵d̵u̵a̵l̵,̵n̵o̵r̵m̵_̵m̵u̵l̵,̵a̵b̵s̵_̵o̵f̵_̵n̵o̵n̵n̵e̵g̵[̲M̲,̲ ̲m̲i̲x̲e̲d̲R̲e̲s̲i̲d̲u̲a̲l̲,̲ ̲a̲b̲s̲_̲o̲f̲_̲n̲o̲n̲n̲e̲g̲ (n0 x)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [2630/2636] Built PhaseIII.GeometricData (12s)
+✔ [2631/2636] Built PhaseIII.Budget (5.9s)
+✔ [2632/2636] Built PhaseIII.Resolution (3.7s)
+✔ [2633/2636] Built PhaseIII.Main (5.7s)
+✔ [2634/2636] Built PhaseIII.HalfIntegers (2.4s)
+✔ [2635/2636] Built PhaseIII (1.6s)
+Build completed successfully (2636 jobs).

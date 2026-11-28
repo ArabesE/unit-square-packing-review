@@ -1,0 +1,4 @@
+threshold 3/2: 2048 crossed faces, original variation 98335/512
+threshold 2: 0 crossed faces, retained variation 9669771265/33554432
+full mask on perfect grid: loss 15, interior crossings 0, exterior faces 128
+mismatched populations: joint deficit 1, marginal bound 0

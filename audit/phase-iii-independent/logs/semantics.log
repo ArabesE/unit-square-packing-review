@@ -1,0 +1,5 @@
+'IndependentAudit.finite_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndependentAudit.arbitrary_family_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndependentAudit.every_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndependentAudit.actual_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndependentAudit.area_outside_squares' depends on axioms: [propext, Classical.choice, Quot.sound]

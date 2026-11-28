@@ -1,0 +1,18 @@
+PackingPhaseIII.unrestricted_five_ninths: 45427 reachable declarations including foundations; axioms #[Quot.sound, Classical.choice, propext]
+Reachable from principal proof: PackingPhaseIII.paired_local_rigidity
+Reachable from principal proof: PackingPhaseIII.wall_local_rigidity
+Reachable from principal proof: PackingPhaseIII.edited_waste
+Reachable from principal proof: PackingPhaseIII.coefficient_cutoff
+Reachable from principal proof: PackingPhaseIII.good_rows
+Reachable from principal proof: PackingPhaseIII.packing_balance
+Reachable from principal proof: PackingPhaseIII.macro_balance
+Reachable from principal proof: PackingPhaseIII.resolved_fields
+Reachable from principal proof: PackingPhaseIII.interior_coherence
+Reachable from principal proof: PackingPhaseIII.selected_rows
+Reachable from principal proof: PackingAudit.small_error
+PackingPhaseIII.minimum_waste_lower_bound: 45439 reachable declarations including foundations; axioms #[Quot.sound, Classical.choice, propext]
+PackingPhaseIII.half_integer_square_root: 45452 reachable declarations including foundations; axioms #[Quot.sound, Classical.choice, propext]
+Dependencies to replay: 45452; base module count: 0
+Passed PackingPhaseIII.unrestricted_five_ninths
+Passed PackingPhaseIII.minimum_waste_lower_bound
+Passed PackingPhaseIII.half_integer_square_root

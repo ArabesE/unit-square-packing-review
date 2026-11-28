@@ -1,0 +1,96 @@
+PackingPhaseIII.unrestricted_five_ninths (δ : ℝ) :
+  0 < δ →
+    δ ≤ 1 / 2 →
+      ∃ c > 0,
+        ∃ L₀ > 0,
+          ∀ (L : ℝ),
+            L₀ ≤ L →
+              δ ≤ Int.fract L →
+                Int.fract L ≤ 1 - δ → ∀ (n : ℕ) (a : PackingAudit.Packing L n), c * L ^ (5 / 9) ≤ L ^ 2 - ↑n
+PackingPhaseIII.half_integer_square_root (C : ℝ) :
+  ∃ k₀,
+    ∀ (k : ℕ),
+      k₀ ≤ k →
+        have L := ↑k + 1 / 2;
+        C * √L < PackingAudit.minimumWaste L
+'PackingPhaseIII.half_integer_square_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.unrestricted_five_ninths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.geometric_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.minimum_waste_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PackingPhaseIII.GeometricLowerBound : Prop :=
+∀ (δ : ℝ),
+  0 < δ →
+    δ ≤ 1 / 2 →
+      ∃ c > 0,
+        ∃ L₀ > 0,
+          ∀ (L : ℝ),
+            L₀ ≤ L →
+              δ ≤ Int.fract L →
+                Int.fract L ≤ 1 - δ → ∀ (n : ℕ) (a : PackingAudit.Packing L n), c * L ^ (5 / 9) ≤ L ^ 2 - ↑n
+'PackingPhaseIII.geometric_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.resolved_fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.model_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.geometric_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.wall_mismatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.selected_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.line_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.lineMass_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.axial_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.mixed_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.signed_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.complete_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.interior_coherence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.row_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.row_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.jet_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.oneD_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.axial_forcing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.diagonal_forcing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.wall_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.macro_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.smooth_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.signal_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.smooth_signal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.mesh_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.packing_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.spread_tile_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.weak_tile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.point_to_tile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.same_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.physical_coherence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.field_translation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.axial_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.diagonal_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.exterior_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.mass_symbol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.first_symbol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.good_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.coefficient_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.edited_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.angular_cutoff_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.edited_waste' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.mesh_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.packing_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.total_incell_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.paired_local_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.wall_local_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.total_local_void' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.tilt_symbols' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.tile_corridor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.slab_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.order_fibers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.bank_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.clear_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.vertical_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.canonical_tile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.strip_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.phase_of_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.row_jumps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.symbol_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.first_moment_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.packing_taylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.transport_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingPhaseIII.endpoint_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingAudit.cell_coherence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackingAudit.small_error' depends on axioms: [propext, Classical.choice, Quot.sound]
