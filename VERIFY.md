@@ -1,13 +1,13 @@
 # Reproduce the paper and proof
 
-The release includes the complete local Lean source, the corrected LaTeX, the bibliography, and the historical verification outputs used for comparison. Only public upstream downloads are required. The Linux procedure below uses an empty checkout. The supplied release ZIP also works after extraction.
+The release includes the complete local Lean source, the published Hexagon LaTeX, the bibliography, and the historical verification outputs used for comparison. Only public upstream downloads are required. The Linux procedure below uses an empty checkout. The historical review ZIP includes the instructions and manifest for that edition.
 
 ## Tools
 
-Use Git, Bash 4 or later, Python 3, GNU Make and coreutils, curl, tar with zstd support, a C toolchain, and TeX Live with pdfLaTeX, BibTeX, AMS classes, Latin Modern, microtype, mathtools, booktabs and hyperref. Allow several gigabytes for Lean and the compiled public libraries. The byte-identical PDF reference uses pdfTeX 1.40.26, BibTeX 0.99d and the corresponding TeX Live 2025/dev Debian fonts and packages. Other TeX installations can produce a valid typesetting with different PDF bytes. The proof can be checked separately from the PDF.
+Use Git, Bash 4 or later, Python 3, GNU Make and coreutils, curl, tar with zstd support, a C toolchain, Poppler (pdftotext), and TeX Live with pdfLaTeX, AMS classes, Latin Modern, microtype, mathtools, booktabs and hyperref. Allow several gigabytes for Lean and the compiled public libraries. The manifest records the checksum of the stored Hexagon PDF, and the rebuild checks its extracted text after removing the publisher’s identifier.
 
 ```sh
-git clone --branch v1.0-review --single-branch https://github.com/ArabesE/unit-square-packing-review.git
+git clone --branch main --single-branch https://github.com/ArabesE/unit-square-packing-review.git
 cd unit-square-packing-review
 sha256sum --check --quiet SHA256SUMS
 ```
@@ -28,7 +28,7 @@ export PATH="$toolchain_dir/lean-4.24.0-linux/bin:$PATH"
 bash scripts/verify.sh
 ```
 
-The script verifies the SHA-256 manifest, typesets the paper in a temporary directory, compares it byte for byte, fetches nine dependency revisions from the locked public Git URLs, and retrieves the external Mathlib cache. It builds the local project and compares the axiom output, the submitted replay, three independent Lean clients and the independent empty-kernel replay with the recorded results. The cache contains external library artifacts. The local proof and clients compile from the included source. Mathlib is pinned at `f897ebcf72cd16f89ab4577d0c826cd14afaafc7`. [Script](scripts/verify.sh) · [Lake manifest](formalization/lake-manifest.json) · [Public pins](audit/phase-iii-independent/logs/pinned.log)
+The script verifies the SHA-256 manifest, typesets the paper in a temporary directory, compares its text with the official PDF, fetches nine dependency revisions from the locked public Git URLs, and retrieves the external Mathlib cache. It builds the local project and compares the axiom output, the submitted replay, three independent Lean clients and the independent empty-kernel replay with the recorded results. The cache contains external library artifacts. The local proof and clients compile from the included source. Mathlib is pinned at `f897ebcf72cd16f89ab4577d0c826cd14afaafc7`. [Script](scripts/verify.sh) · [Lake manifest](formalization/lake-manifest.json) · [Public pins](audit/phase-iii-independent/logs/pinned.log)
 
 The expected final output includes `base module count: 0` and `Passed` for each of the following targets.
 
@@ -55,6 +55,6 @@ lake env lean ../audit/phase-iii-independent/lean/Semantics.lean
 lake env lean --run ../audit/phase-iii-independent/lean/Chain.lean
 ```
 
-For the paper alone, run `make -B -C publication` at the repository root. The corrected PDF’s SHA-256 is `9e31bbd40b1f88265d1896c3824792f9c88cb7bf266f67ff401da4fd2e674cc4`. [Makefile](publication/Makefile) · [LaTeX](publication/manuscript.tex) · [Bibliography](publication/references.bib)
+For the paper alone, run `make -B -C publication`. The local output is `publication/manuscript-local.pdf`; the publisher’s copy is `publication/manuscript.pdf` (SHA-256 `bf26e86fdcde2fe7eaece125d2767ecc442553e9aa571f623cabc340d27aac20`). The source includes the typeset bibliography. [Official PDF](https://hexagonmath.org/pdf/2611.01326v1) · [Makefile](publication/Makefile) · [LaTeX](publication/manuscript.tex) · [Bibliography](publication/references.bib)
 
 [Manuscript-to-Lean index](publication/PROOF-MAP.md) · [Recorded Lean build](audit/phase-iii-independent/logs/build.log) · [Transitive axiom record](audit/phase-iii-independent/logs/axioms.log) · [Editorial PDF check](audit/publication/logs/final-editorial.log)

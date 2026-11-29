@@ -2,7 +2,7 @@
 
 The early chronology is investigator-reported. During final editorial review, the investigator confirmed the initial control-theory proposal, the subsequent research direction and the following allocation of contributions.
 
-The investigator selected the classical square-packing problem for this project, proposed control theory, including PID control, as an interdisciplinary starting point, and asked the AI research agent to pursue sustained interdisciplinary research. Using instructions developed with AI assistance, the investigator directed further exploration of the unrestricted waste exponent, independent adversarial auditing, complete Lean formalization and publication preparation.
+Huilong Bian selected the classical square-packing problem for this project, proposed control theory, including PID control, as an interdisciplinary starting point, and asked the AI research agent to pursue sustained interdisciplinary research. Using instructions developed with AI assistance, the investigator directed further exploration of the unrestricted waste exponent, independent adversarial auditing, complete Lean formalization and publication preparation.
 
 AI systems generated the mathematical discoveries and written proofs, the computational implementations, the Lean formalization, and the drafting and editing of the manuscript. The initial motivation led to a proof using local geometry, Fourier analysis and the selection of whole rows. Separate AI sessions reconstructed the mathematical argument and audited the formalization. Lean’s kernel checked the resulting proof terms.
 
@@ -18,4 +18,4 @@ AI systems generated the mathematical discoveries and written proofs, the comput
 
 The preparer of the earlier publication candidate reported a further Lean build and kernel replay. The publication auditor independently rebuilt the PDF and checked the identity of the logical inputs. The subsequent editorial check verified the corrected paper against its LaTeX and checked the logical inputs by Git identity. These AI-based reviews are distinct from conventional academic peer review.
 
-The investigator authorized this public expert-review release. Final academic authorship, affiliations and approval of the disclosure for any journal submission remain for the investigator. [Draft disclosure](AI-DISCLOSURE.md)
+The investigator authorized the public expert-review release. Hexagon v1 lists Bian as contributor and records no human author claim. Palomar lists Bian as project author and responsible maintainer of the Lean 4.35 port. [Published disclosure](AI-DISCLOSURE.md) · [Hexagon](https://hexagonmath.org/2611.01326v1) · [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-11-29-000043&version=1)

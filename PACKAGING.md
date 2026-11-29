@@ -13,11 +13,15 @@ Version `v1.0-review` is a standalone expert-review edition with a fresh Git his
 | Final corrected manuscript and disclosure | `0f10ab0555230e3ef80d3606e46d9510640a5712` |
 | Final editorial verification | `55002c84531e1cba082b9f46895e535e01a35f9e` |
 
-## Preserved inputs
+## Published manuscript on the default branch
+
+The current PDF, TeX and bibliography are byte copies of the Hexagon v1 PDF and the two typesetting inputs in its source ZIP. Comparison with the review tag found identical TeX from the opening mathematical section through the formal-verification discussion, including every theorem and proof. The published source adds first-page verification links, expands the contributor disclosure and embeds the bibliography with revised link targets. Hexagon stamps its identifier on the distributed PDF. The preprint carries CC BY 4.0. Existing source-code licenses and notices retain their original scope. [Paper](https://hexagonmath.org/2611.01326v1) · [Official source ZIP](https://hexagonmath.org/src/2611.01326v1) · [Review tag](https://github.com/ArabesE/unit-square-packing-review/tree/v1.0-review)
+
+## Preserved inputs in the review tag
 
 - The complete [formalization tree](formalization) matches Git tree `9cfdc7fbe04e2bee02c5f6584953eccf6cf8db32` at the verified revision, including file modes, source, toolchain and dependency pins. Lake also imports the local library [Audit.lean](audit/phase-ii/lean/Audit.lean) via the original relative directory. This file matches the verified Git blob `f7e6b96ca3311bc02a25693ab7dac40e12b69bd0`.
 - The [four independent Lean programs and Lean license notice](audit/phase-iii-independent/lean) match their formal-audit Git tree `07965f95da53f007b9424797cea06a49e492b0df`. The project entry point, axiom and replay drivers and independent clients transitively import 74 local Lean files in total. Their remaining imports are provided by Lean and Mathlib. These sources include the actual packing model, signed moment estimates, semantic client and independent replay.
-- The [manuscript PDF](publication/manuscript.pdf), [LaTeX](publication/manuscript.tex), [bibliography](publication/references.bib), [Makefile](publication/Makefile) and [draft disclosure](publication/AI-DISCLOSURE.md) are byte-identical to the corrected publication revision. The PDF contains 11 pages. The earlier seven- and ten-page manuscripts mentioned in historical reports are separate revisions.
+- The [tagged paper and build files](https://github.com/ArabesE/unit-square-packing-review/tree/v1.0-review/publication) preserve the eleven-page corrected review manuscript and its draft disclosure byte for byte.
 - The [SHA-256 manifest](SHA256SUMS) covers all tracked files except itself. The ZIP contains the source tree at the release commit, including this manifest. No Git object database, dependency checkout, compiler or compiled Lean cache is needed in the archive.
 
 ## Editorial and privacy treatment

@@ -8,13 +8,25 @@ tmp=$(mktemp -d)
 trap 'rm -r "$tmp"' EXIT
 cp publication/Makefile publication/manuscript.tex publication/references.bib "$tmp/"
 make -C "$tmp" -B > "$tmp/tex-build.log" || { cat "$tmp/tex-build.log"; exit 1; }
-cmp publication/manuscript.pdf "$tmp/manuscript.pdf"
-if grep -Eq '^!|^(LaTeX|Package [^ ]+) Warning:|Overfull' "$tmp/manuscript.log" ||
-   grep -q 'Warning--' "$tmp/manuscript.blg"; then
+pdftotext -raw publication/manuscript.pdf "$tmp/published.txt"
+pdftotext -raw "$tmp/manuscript-local.pdf" "$tmp/local.txt"
+python3 - "$tmp/published.txt" "$tmp/local.txt" <<'PYTHON'
+from pathlib import Path
+import sys
+
+published, local = (Path(path).read_text().split() for path in sys.argv[1:])
+stamp = 'hexagon:2611.01326v1'
+if published.count(stamp) != 1:
+    sys.exit('Expected one Hexagon identifier in the published PDF.')
+published.remove(stamp)
+if published != local:
+    sys.exit('The extracted text differs from the published paper.')
+PYTHON
+if grep -Eq '^!|^(LaTeX|Package [^ ]+) Warning:|Overfull' "$tmp/manuscript-local.log"; then
     echo 'Unexpected diagnostics in the final manuscript build.' >&2
     exit 1
 fi
-echo 'Manuscript rebuilt byte for byte.'
+echo 'Published-file checksums and rebuilt manuscript text match.'
 
 cd formalization
 lean --version

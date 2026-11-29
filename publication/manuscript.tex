@@ -28,6 +28,11 @@ Let \(W(L)\) be the minimum area left uncovered by a packing of independently ro
 \end{abstract}
 \maketitle
 
+\begin{center}\small
+\textbf{Formal proof and independent AI audit}\\
+\href{https://github.com/ArabesE/unit-square-packing-review/tree/480092bf18b1402d94a22acd4227b9b73b6828fb/formalization}{Lean project} \enspace$\cdot$\enspace \href{https://github.com/ArabesE/unit-square-packing-review/blob/480092bf18b1402d94a22acd4227b9b73b6828fb/VERIFY.md}{Verification instructions} \enspace$\cdot$\enspace \href{https://github.com/ArabesE/unit-square-packing-review/blob/480092bf18b1402d94a22acd4227b9b73b6828fb/audit/phase-iii-independent/referee-report.md}{Independent audit report}
+\end{center}
+
 \section{Statement and mechanism}\label{sec:intro}
 Place closed unit squares in \([0,L]^2\), allowing each square its own center and orientation and requiring pairwise disjoint interiors. Write \(W\) for the Lebesgue area of the uncovered set and \(W(L)\) for its minimum over packings. Every finite subfamily of \(N\) tiles has area \(N\le L^2\), since tile boundaries have measure zero. This excludes infinite families, gives \(W=L^2-N\), and shows that the minimum is attained because the empty packing is admissible and there are only finitely many attainable counts. Write \(\{L\}=L-\lfloor L\rfloor\).
 
@@ -304,8 +309,62 @@ The particular budget \eqref{eq:error} explains the exponent. For power scales \
 The accompanying Lean~4.24.0 project uses a revision-pinned Mathlib \cite{lean,mathlib}. In the namespace \texttt{PackingPhaseIII}, the theorem \texttt{unrestricted\_five\_ninths} quantifies over geometric packings of every finite cardinality. The minimum-waste and half-integer statements also have proof objects. An independent AI-based audit checked the interpretation using arbitrary index types, topological interiors and the area outside the union of the closed tile images. The audit replayed the union of the three transitive dependency sets in a Lean kernel initially containing no modules. All 45,452 reachable declarations were replayed and the three theorem types recovered. The only named axioms in the chains were propositional extensionality, classical choice and quotient soundness. The audit report, pinned revisions, replay program and manuscript-to-Lean index accompany the paper. Kernel verification concerns the formal statements and their proofs. Bibliographic priority and academic peer review are separate questions.
 
 \paragraph{Research provenance.}
-The investigator reports selecting the classical packing problem and proposing control theory, including PID control, as a starting point. The investigator directed the subsequent research, auditing, Lean formalization and publication preparation with AI-assisted instructions. AI systems produced the mathematical discoveries, proofs, computational implementations, formalization and manuscript. Separate AI sessions conducted the mathematical and formal verification audits. A detailed contribution record and a draft disclosure accompany this review copy.
+The investigator reports selecting the classical packing problem and proposing control theory, including PID control, as a starting point. The investigator directed the subsequent research, auditing, Lean formalization and publication preparation with AI-assisted instructions. AI systems produced the mathematical discoveries, proofs, computational implementations, formalization and manuscript. Separate AI sessions conducted the mathematical and formal verification audits. The investigator understands the central ideas and overall proof structure and has not independently verified every technical step. The \href{https://github.com/ArabesE/unit-square-packing-review/blob/480092bf18b1402d94a22acd4227b9b73b6828fb/publication/PROVENANCE.md}{public contribution record} gives the evidence by stage.
 
-\bibliographystyle{amsplain}
-\bibliography{references}
+% Bibliography rendered from the accompanying references.bib with amsplain.
+\providecommand{\bysame}{\leavevmode\hbox to3em{\hrulefill}\thinspace}
+\begin{thebibliography}{10}
+
+\bibitem{correction}
+Marat~Z. Arslanov and Hong~Duc Bui, \emph{Note on \textquotedblleft{Efficient
+  Packings of Unit Squares in a Large Square}\textquotedblright}, Discrete
+  Comput. Geom. \textbf{76} (2026), no.~2, 805--812, Published online in 2025.
+  \href{https://doi.org/10.1007/s00454-025-00767-w}{doi:10.1007/s00454-025-00767-w}.
+
+\bibitem{buigood}
+Hong~Duc Bui, \emph{Square packing with asymptotically smallest waste only
+  needs good squares}, Proceedings of the 37th Canadian Conference on
+  Computational Geometry (Toronto), 2025,
+  \href{https://cccg-wads-2025.eecs.yorku.ca/cccg-papers/7B3.pdf}{Conference
+  version}. Preprint:
+  \href{https://arxiv.org/abs/2504.09489v1}{arXiv:2504.09489v1}, pp.~355--361.
+
+\bibitem{buiupper}
+\bysame, \emph{Square packing with {$O(x^{0.6})$} wasted area}, 2025, Preprint,
+  revised 2026. \href{https://arxiv.org/abs/2508.04603v2}{arXiv:2508.04603v2}.
+
+\bibitem{chunggraham}
+Fan Chung and Ron Graham, \emph{Efficient packings of unit squares in a large
+  square}, Discrete Comput. Geom. \textbf{64} (2020), no.~3, 690--699,
+  \href{https://doi.org/10.1007/s00454-019-00088-9}{doi:10.1007/s00454-019-00088-9}.
+
+\bibitem{eg}
+P.~Erd{\H{o}}s and R.~L. Graham, \emph{On packing squares with equal squares},
+  J. Combin. Theory Ser. A \textbf{19} (1975), no.~1, 119--123,
+  \href{https://api.crossref.org/works/10.1016/0097-3165(75)90099-0}{doi:10.1016/0097-3165(75)90099-0}.
+
+\bibitem{lean}
+{Lean developers}, \emph{The {Lean} theorem prover}, 2025, Version 4.24.0.
+  \href{https://github.com/leanprover/lean4/releases/tag/v4.24.0}{Release and
+  source}.
+
+\bibitem{mcclenagan}
+Rory McClenagan, \emph{Optimally packing a large square by unit squares}, 2026,
+  Preprint. \href{https://arxiv.org/abs/2602.01484v1}{arXiv:2602.01484v1}.
+
+\bibitem{robins}
+Sinai Robins, \emph{Fourier analysis on polytopes and the geometry of numbers},
+  Student Mathematical Library, vol. 107, American Mathematical Society, 2024,
+  \href{https://api.crossref.org/works/10.1090/stml/107}{doi:10.1090/stml/107}.
+
+\bibitem{rv}
+K.~F. Roth and R.~C. Vaughan, \emph{Inefficiency in packing squares with unit
+  squares}, J. Combin. Theory Ser. A \textbf{24} (1978), no.~2, 170--186,
+  \href{https://api.crossref.org/works/10.1016/0097-3165(78)90005-5}{doi:10.1016/0097-3165(78)90005-5}.
+
+\bibitem{mathlib}
+{The Mathlib Community}, \emph{Mathlib for {Lean 4}}, 2025, Repository revision
+  \href{https://github.com/leanprover-community/mathlib4/tree/f897ebcf72cd16f89ab4577d0c826cd14afaafc7}{\texttt{f897ebcf72cd}}.
+
+\end{thebibliography}
 \end{document}
